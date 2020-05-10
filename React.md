@@ -11,11 +11,11 @@ https://www.c-sharpcorner.com/article/what-and-why-reactjs/
 ____
 ## Why use React functional components versus React Class components
 
-Functional components typically result in less code which is easier to read. This is because class components make use of constructs which are not needed in functional components such as the class constructor, lifecycle methods (`componentDidMount()`, `componentDidUpdate()`, etc.), render and method bindings (`this.handleClick.bind(this)`). Additionally, some anomalies may occur if the mutable nature of `this` is not considered.
+Functional components typically result in less code which is easier to read. This is because class components make use of constructs which are not needed in functional components such as the class constructor, lifecycle methods (`componentDidMount()`, `componentDidUpdate()`, etc.), `render()` and method bindings (`this.handleClick.bind(this)`). Additionally, some anomalies may occur if the mutable nature of `this` is not considered.
 
 With the introduction of hooks, functional components can now manage state and lifecycle with `useState()` and `useEffect()` respectively. There are other hooks available as well as the capability of creating custom hooks. The `useEffect()` hook can be triggered selectively on a specific state change by adding the state to the dependency array of the hook.
 
-While class components may provide more functionality, functional components allow related code to be grouped within sub-functions rather than being separated within the various lifecycle methods. Several issues in React can be avoided by using functional components leading to optimized code.
+While class components may provide more functionality, functional components allow related code to be grouped within sub-functions rather than being separated within the various lifecycle methods. Several issues in React can be avoided by using functional components, leading to optimized code.
 
 Sources:
 
