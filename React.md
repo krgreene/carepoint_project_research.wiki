@@ -30,6 +30,8 @@ ____
 
 Using functional components in React, initial state is declared through array destructuring of the `useState()` hook. 
 ```javascript
+import React, { useState } from 'react'
+...
 const [username, setUsername] = useState('Visitor')
 ```
 `useState()` accepts a default value as an argument. This can be a primitive or object. It returns the state variable and setter. The above statement can be used as many times as necessary to declare different state variables.
@@ -59,7 +61,7 @@ this.setState({username: 'Ria'})
 ### About state management
 Setting state is asynchronous, therefore, changes may not be immediately reflected in the state variable.
 
-There are tools such as Redux, xState and React's Context API for managing complex state centrally, however, the need to manage state centrally will depend on program architecture and complexity. For simple programs, state can be kept within or close to the dependent components to avoid undesired side effects.
+There are tools such as Redux, xState and React's Context API for managing state centrally, however, the need to manage state centrally will depend on program architecture and complexity. For simple programs, state can be kept within or close to the dependent components.
 
 Sources:
 
