@@ -29,6 +29,10 @@ https://maptimeboston.github.io/leaflet-intro/
 
 https://github.com/Leaflet/Leaflet.markercluster
 
+https://leafletjs.com/
+
+https://developers.google.com/maps/documentation/
+
 
 ## How to deploy custom data sources on Leaflet
 
