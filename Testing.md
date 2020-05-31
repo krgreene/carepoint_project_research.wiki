@@ -20,7 +20,7 @@ https://www.toptal.com/freelance/your-boss-won-t-appreciate-tdd-try-bdd
 
 ## Differences between JavaScript testing tools Jest, Mocha and Enzyme
 
-Enzyme is JavaScript utility for testing React Components with support for React Hooks. Enzyme is compatible with testing frameworks such Jest and Mocha. It supports full and shallow rendering.
+Enzyme is a JavaScript utility for testing React Components with support for React Hooks. Enzyme is compatible with testing frameworks such Jest and Mocha. It supports full and shallow rendering.
 
 Jest is a JavaScript testing library. It supports snapshots, assertions, parallelization, testing of async functions and mocking. Apps created with `create-react-app` already have support for Jest.
 
@@ -36,7 +36,7 @@ https://jestjs.io/en/
 
 
 ## Using React Testing Library
-Like Jest, React Testing Library is included in the `create-react-app` setup. The functionality of both libraries can be combined. Testing Library does not provide access to a components internal API, therefore, tests do not break when internal implementation details change. This is an example of BDD.
+Like Jest, React Testing Library is included in the `create-react-app` setup. The functionality of both libraries can be combined. Testing Library does not provide access to a component's internal API, therefore, tests do not break when internal implementation details change. This is an example of BDD.
 
 Below is a simple implementation of a test script which checks that a title and map element are rendered, then checks the result of clicking the map. Elements to be retrieved by id are tagged with the `data-testid` property.
 
