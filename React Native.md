@@ -52,7 +52,19 @@ https://programmingwithmosh.com/react-native/expo-or-not-building-react-native-a
 1. Test the app before uploading the bundle to Play Store. 
 1. App Signing needs to be configured in the Google Play Console. Also provide the app description, screenshots and other details necessary for Play Store.
 
+### App Store with Expo CLI
+
+1. Configure the `app.json` file.
+1. Build the app using `expo build: ios`.
+1. Download the archive.
+1. Create a new app in iTunes Connect.
+1. Use XCode to submit the app.
 
 Sources:
 
 https://reactnative.dev/docs/signed-apk-android
+
+https://docs.expo.io/distribution/building-standalone-apps/
+
+https://codeburst.io/how-to-deploy-a-create-react-native-app-to-the-appstore-229a8fa36fb1
+
