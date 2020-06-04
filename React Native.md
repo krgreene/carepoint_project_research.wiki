@@ -24,13 +24,13 @@ https://nevercode.io/blog/flutter-vs-react-native-a-developers-perspective/
 
 ## Differences between React Native CLI and Expo
 
-`react-native-webview-leaflet` only works with `expo`.
-
 Expo generally makes building and testing React Native apps simpler. Expo can port the app to multiple devices simultaneously during testing, including over WiFi. It also includes a browser interface for debugging the app and several features such as a mobile app to facilitate deployment and sharing the app over the internet. Apps can be published to Expo servers. Expo focuses on simplicity while React Native CLI gives more control over the development process. Expo apps are generally larger in size than apps built with Native CLI due to bundled modules. You are also limited to the React Native version supported by Expo as well as the supported native APIs.
 
-React Native CLI uses different built systems for Android and iOS. Android Studio and XCode can be used to test and build apps for each respective platform. Expo provides built-in utilities for building both Android and iOS apps.
+React Native CLI uses different build systems for Android and iOS. Android Studio and XCode can be used to test and build apps for each respective platform. Expo provides built-in utilities for building both Android and iOS apps.
 
 While React Native CLI allows the use of platform native code, Expo does not. To regain this advantage, the app must first be ejected from Expo. 
+
+Note: `react-native-webview-leaflet` only works with `expo`.
 
 Sources:
 
