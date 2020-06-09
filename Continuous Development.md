@@ -8,7 +8,7 @@ Travis CI integrates with GitHub and all open-source projects run on the platfor
 
 Jenkins is distributable across multiple machines and is extensible with plugins. Multiple Jenkins servers can be used to achieve parallelism. Jenkins can be run with Docker containers or standalone.
 
-Render is cloud service which can host websites, services and databases. Render automatically updates hosted applications based on changes to GitHub or GitLab repositories. Render can also be configured in YAML and supports Docker containers.
+Render is a cloud service which can host websites, services and databases. Render automatically updates hosted applications based on changes to GitHub or GitLab repositories. Render can also be configured in YAML and supports Docker containers.
 
 Sources:
 
@@ -29,7 +29,7 @@ https://www.jenkins.io/
 
 ## How CI/CD differs for mobile versus the web
 
-The CI/CD processes for web and mobile differ from the deployment stage. Whereas a web app is made publicly available by deploying to a hosting service, a mobile app has to be deployed to one or more app stores, where it must conform to the store's guidelines and may require a review process. The app must first be signed before upload. Consideration must also be given to building for multiple devices, platform versions and keeping track of the versions users have installed, since upgrade may not be automatic.
+The CI/CD processes for web and mobile differ from the deployment stage. Whereas a web app is made publicly available by deploying to a hosting service, a mobile app has to be deployed to one or more app stores, where it must conform to the store's guidelines and may require a review process. The app may need to be signed before upload. Consideration must also be given to building for multiple devices, platform versions and keeping track of the versions users have installed, since upgrade may not be automatic.
 
 Another difference occurs in beta testing. For the web, code can be deployed to a staging area accessible to beta testers. For mobile apps, the build must be distributed either directly or via a third party. Some app stores support hosting alpha and beta builds.
 
@@ -40,7 +40,7 @@ https://stories.nevercode.io/continuous-integration-for-mobile-vs-web-applicatio
 https://www.applause.com/blog/continuous-deployment-mobile-app-development
 
 ## Test automation with Appium
-Appium is used to automate testing of apps on Android, iOS and Windows desktop using WebDriver. Appium can be used with any test runner or framework such as Jest, and any programming language.
+Appium is an automation tool for Android, iOS and Windows desktop which uses WebDriver. Appium can be used with any test runner or framework such as Jest, and any programming language. This is because Appium works as a server which accepts test requests via a REST API and then issues commands to the application.
 
 Appium installs as a `node` package.
 
